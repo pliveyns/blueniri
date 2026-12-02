@@ -57,7 +57,7 @@ modules:
         - gvfs-nfs
         - gvfs-smb
         - gvfs-goa
-        - gvsf-fuse
+        - gvfs-fuse
         - udiskie
         - bats
         - pam_oo7
