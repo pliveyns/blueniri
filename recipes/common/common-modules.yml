@@ -62,6 +62,7 @@ modules:
         - bats
         - pam_oo7
         - oo7-cli
+        - speech-dispatcher
         
     remove:
       packages:
