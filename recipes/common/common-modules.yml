@@ -63,6 +63,7 @@ modules:
         - pam_oo7
         - oo7-cli
         - speech-dispatcher
+        - speech-dispatcher-utils
         
     remove:
       packages:
