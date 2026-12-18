@@ -18,7 +18,7 @@ modules:
           # Photo, Music & Video
           - org.gnome.Loupe
           - org.gnome.Snapshot
-          - org.gnome.Photos
+          #- org.gnome.Photos
           - com.github.rafostar.Clapper
           - fr.handbrake.ghb
           - com.spotify.Client
@@ -40,7 +40,8 @@ modules:
           - org.cryptomator.Cryptomator          # Cryptomator Encryption tool
 
           # Messaging
-          - social.whalebird.WhalebirdDesktop    # Whalebird mastodon client
+          #- social.whalebird.WhalebirdDesktop    # Whalebird mastodon client (deprecated)
+          - dev.geopjr.Tuba                      # Mastodon client
           - im.riot.Riot                         # Element app; matrix client
           - dev.vencord.Vesktop                  # Discord App
 
